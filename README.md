@@ -4,6 +4,19 @@ ReWearth is a sustainability-focused platform that helps students reduce fast fa
 
 A full-stack clothing swap platform with coin-based economy, structured chat negotiation, and secure OTP verification.
 
+## 🚀 **One-Click Deploy**
+
+### **Deploy Backend to Railway**
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/rewearth-backend?referralCode=rewearth)
+
+### **Deploy Frontend to Vercel**
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/saidakshinsridhar/rewearth---hack-nocturne&env=VITE_API_URL&envDescription=Backend%20API%20URL&envLink=https://railway.app)
+
+### **Deploy Frontend to Netlify**
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/saidakshinsridhar/rewearth---hack-nocturne)
+
+---
+
 ## 🚀 Quick Start
 
 ### **Local Development**
@@ -19,7 +32,7 @@ npm run dev
 ```
 
 ### **Deploy to Production**
-See **[DEPLOY_NOW.md](DEPLOY_NOW.md)** for step-by-step deployment instructions.
+See **[DEPLOY_WALKTHROUGH.md](DEPLOY_WALKTHROUGH.md)** for step-by-step deployment instructions.
 
 ## ✨ Features
 
@@ -46,7 +59,7 @@ See **[DEPLOY_NOW.md](DEPLOY_NOW.md)** for step-by-step deployment instructions.
 
 ## 📚 Documentation
 
-- **[DEPLOY_NOW.md](DEPLOY_NOW.md)** - Step-by-step deployment guide
+- **[DEPLOY_WALKTHROUGH.md](DEPLOY_WALKTHROUGH.md)** - Step-by-step deployment guide
 - **[DEPLOYMENT_CHECKLIST.md](DEPLOYMENT_CHECKLIST.md)** - Complete deployment checklist
 - **[API_KEYS_GUIDE.md](API_KEYS_GUIDE.md)** - API keys and configuration
 - **[INTEGRATION.md](INTEGRATION.md)** - Frontend-backend integration
@@ -143,7 +156,7 @@ MIT License - feel free to use this project for learning or commercial purposes.
 
 - **Documentation**: See docs folder
 - **Issues**: Open a GitHub issue
-- **Deployment Help**: See DEPLOY_NOW.md
+- **Deployment Help**: See DEPLOY_WALKTHROUGH.md
 
 ## 🎉 Acknowledgments
 
@@ -151,4 +164,4 @@ Built with ❤️ for sustainable fashion and the circular economy.
 
 ---
 
-**Ready to deploy?** Check out [DEPLOY_NOW.md](DEPLOY_NOW.md) to get started! 🚀
+**Ready to deploy?** Check out [DEPLOY_WALKTHROUGH.md](DEPLOY_WALKTHROUGH.md) to get started! 🚀
